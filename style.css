@@ -1,0 +1,126 @@
+* {
+margin: 0;
+padding: 0%;
+box-sizing: border-box;
+font-family: iransansweb;
+}
+
+body {
+    direction: rtl;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to bottom left, #0070d3, #000);
+}
+
+.container {
+max-width: 500px;
+width: 100%;
+background-color: #fff;
+padding: 20px;
+border-radius: 5px;
+margin: 300px auto;
+box-shadow: 0 10px 15px rgba(0, 0, 0, 0.7);
+}
+
+.container .todo-header {
+    font-size: 22px;
+    font-weight: 800;
+    text-align: center;
+}
+
+.container .input-todo {
+    display: flex;
+    margin: 20px 0;
+    width: 100%;
+    height: 45px;
+}
+
+.input-todo input {
+    width: 100%;
+    padding-right: 15px;
+    border: 1px solid #d9d9d9;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+.input-todo button {
+    width: 50px;
+    background-color: #0070d3;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    margin-right: 5px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    font-size: 20px;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.input-todo button.active {
+    opacity: 0.9;
+    pointer-events: auto;
+}
+
+.input-todo button:hover, .info-box button:hover {
+    opacity: 1;
+}
+
+
+.todo-list li {
+    position: relative;
+    list-style: none;
+    margin-bottom: 10px;
+    background-color: #e6f3ff;
+    padding: 10px 15px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.todo-list li .icon {
+    position: absolute;
+    left: -45px;
+    top: 50%;
+    width: 45px;
+    transform: translateY(-50%);
+    color: #fff;
+    background-color: #ff3b3b;
+    text-align: center;
+    border-radius: 0 3px 3px 0;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: all 0.3 ease;
+}
+
+.todo-list li:hover .icon {
+    left: 0;
+}
+
+.container .info-box {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    margin-top: 20px;
+    align-items: center;
+}
+
+.info-box button {
+    background-color: #ff3b3b;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.info-box button.active {
+    opacity: 0.9;
+    pointer-events: auto;
+}
+
+.info-box button:hover {
+    opacity: 1;
+}
